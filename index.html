@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UTM Course Finder — International Student Guide (Group 4)</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/UTM-LOGO.png" alt="UTM Logo" class="brand-logo" />
+        <div>
+          <h1>Course Finder</h1>
+          <p class="subtitle">Academic Programmes for International Students</p>
+        </div>
+      </div>
+      <nav class="top-nav" aria-label="Primary Navigation">
+        <a href="#finder">Find Courses</a>
+        <a href="#compare-section">Compare (<span id="compare-count">0</span>/2)</a>
+        <a href="#checklist-section">Application Checklist</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Explore, Compare &amp; Plan Your Study at UTM</h2>
+      <p>
+        Built around the <strong>International Student</strong> user journey: discover programmes,
+        check tuition fees and entry requirements, compare up to two courses side by side, and review next steps.
+      </p>
+      <div class="journey-strip" aria-label="User Journey Stages">
+        <span>1. Discover</span>
+        <span>2. Access</span>
+        <span>3. Search</span>
+        <span>4. Explore</span>
+        <span>5. Compare</span>
+        <span>6. Decide</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content">
+    <!-- Search & Filter Controls -->
+    <section id="finder" class="filter-panel" aria-label="Search and Filter Programmes">
+      <div class="filter-grid">
+        <div class="field">
+          <label for="search-input">Search Programme / Keyword</label>
+          <input
+            type="text"
+            id="search-input"
+            placeholder="e.g., Data Science, Engineering, MBA..."
+          />
+        </div>
+
+        <div class="field">
+          <label for="level-filter">Study Level</label>
+          <select id="level-filter">
+            <option value="ALL">All Study Levels</option>
+            <option value="Undergraduate">Undergraduate</option>
+            <option value="Postgraduate">Postgraduate</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="faculty-filter">Faculty / Field</label>
+          <select id="faculty-filter">
+            <option value="ALL">All Faculties</option>
+          </select>
+        </div>
+
+        <div class="field actions-inline">
+          <button type="button" id="reset-btn" class="btn btn-secondary">Reset Filters</button>
+        </div>
+      </div>
+      <p id="results-status" class="status-text" role="status">Loading programmes...</p>
+    </section>
+
+    <!-- Course Cards Grid -->
+    <section aria-label="Academic Programmes List">
+      <div id="courses-grid" class="courses-grid"></div>
+    </section>
+
+    <!-- Side-by-Side Comparison Section -->
+    <section id="compare-section" class="panel-box" aria-label="Course Comparison">
+      <div class="panel-header">
+        <div>
+          <h2>Side-by-Side Programme Comparison</h2>
+          <p class="muted">Select up to <strong>2 programmes</strong> to compare tuition, duration, and entry requirements.</p>
+        </div>
+        <button type="button" id="clear-compare-btn" class="btn btn-outline">Clear Selection</button>
+      </div>
+      <div id="compare-container" class="compare-grid">
+        <p class="muted">No programmes selected for comparison yet. Click <strong>"Compare"</strong> on any course card above.</p>
+      </div>
+    </section>
+
+    <!-- Programme Details Modal / Drawer Box -->
+    <section id="detail-section" class="panel-box hidden" aria-label="Selected Programme Details">
+      <div class="panel-header">
+        <h2 id="detail-title">Programme Details</h2>
+        <button type="button" id="close-detail-btn" class="btn btn-secondary">Close Details</button>
+      </div>
+      <div id="detail-body"></div>
+    </section>
+
+<section id="journey-map-section" class="panel-box" aria-label="International Student User Journey Map">
+  <div class="panel-header">
+    <div>
+      <h2>International Student User Journey Map</h2>
+      <p class="muted">Visual overview of how international prospective students discover, explore, compare, and plan their UTM programme application.</p>
+    </div>
+  </div>
+  <figure class="journey-map-figure">
+    <img src="assets/user-journey-map.jpeg" alt="UTM Course Finder International Student User Journey Map" class="journey-map-img" />
+    <figcaption class="muted">Figure: User Journey Map across discovery, search, programme details, comparison, and application readiness.</figcaption>
+  </figure>
+</section>
+    
+    <!-- International Application Checklist (Stage 6: Decide) -->
+   <section id="checklist-section" class="panel-box" aria-label="International Application Checklist">
+  <div class="panel-header">
+    <div>
+      <h2>International Student Application Checklist</h2>
+      <p class="muted">Tick off steps as you prepare your UTM international admission application:</p>
+    </div>
+    <div class="card-actions">
+      <button type="button" id="complete-all-btn" class="btn btn-primary">Mark All Completed</button>
+      <button type="button" id="reset-checklist-btn" class="btn btn-secondary">Reset</button>
+    </div>
+  </div>
+  <ul class="checklist">
+    <li><label><input type="checkbox" class="step-check" /> Confirm target programme, intake (Sept/Feb), and tuition estimate</label></li>
+    <li><label><input type="checkbox" class="step-check" /> Prepare academic transcripts and graduation certificates (certified translations if applicable)</label></li>
+    <li><label><input type="checkbox" class="step-check" /> Verify English language requirement (e.g., IELTS / TOEFL / MUET equivalent)</label></li>
+    <li><label><input type="checkbox" class="step-check" /> Prepare passport copy and EMGS student pass / visa application documents</label></li>
+  </ul>
+  <p id="checklist-progress" class="status-text">0 of 4 readiness steps completed.</p>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>SECV2223 Web Programming — Assignment 2 Prototype (Group 4: UTM Course Finder for International Students). Sample data used for demonstration.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
