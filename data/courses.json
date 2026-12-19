@@ -1,0 +1,54 @@
+[
+  {
+    "id": "CS-BCompSc",
+    "code": "SECVH",
+    "title": "Bachelor of Computer Science (Data Engineering)",
+    "level": "Undergraduate",
+    "faculty": "Faculty of Computing",
+    "duration": "4 Years (8 Semesters)",
+    "tuition_intl_per_sem": "RM 9,850",
+    "entry_req": "High school diploma / A-Level / STPM equivalent + IELTS 5.5 / TOEFL iBT 46",
+    "intake": "September / February",
+    "summary": "Focuses on big data pipelines, distributed computing, data analytics, and intelligent systems for global tech roles.",
+    "highlights": ["Industry Capstone Project", "Cloud & Big Data Lab Access", "International Student Advisory"]
+  },
+  {
+    "id": "ENG-BEngEE",
+    "code": "SKEH",
+    "title": "Bachelor of Engineering (Electrical Engineering)",
+    "level": "Undergraduate",
+    "faculty": "Faculty of Electrical Engineering",
+    "duration": "4 Years (8 Semesters)",
+    "tuition_intl_per_sem": "RM 10,400",
+    "entry_req": "Strong Mathematics & Physics background + English proficiency requirement met",
+    "intake": "September",
+    "summary": "Covers power systems, embedded electronics, control engineering, and sustainable energy infrastructure.",
+    "highlights": ["Accredited Engineering Curriculum", "Hands-on Power & Control Labs", "Industrial Training Placement"]
+  },
+  {
+    "id": "CS-MScDS",
+    "code": "MCSD",
+    "title": "Master of Science in Data Science",
+    "level": "Postgraduate",
+    "faculty": "Faculty of Computing",
+    "duration": "1.5 – 2 Years (Coursework / Mixed Mode)",
+    "tuition_intl_per_sem": "RM 11,200",
+    "entry_req": "Bachelor's degree in Computing or related quantitative field (CGPA >= 3.00 or equivalent) + English requirement",
+    "intake": "September / February",
+    "summary": "Designed for aspiring data scientists and analysts seeking advanced machine learning, statistical modelling, and AI skills.",
+    "highlights": ["Flexible Study Pace", "Applied Research & Analytics", "Career-Focused Curriculum"]
+  },
+  {
+    "id": "MGMT-MBA",
+    "code": "MBAT",
+    "title": "Master of Business Administration (Technopreneurship)",
+    "level": "Postgraduate",
+    "faculty": "Azman Hashim International Business School",
+    "duration": "1.5 – 2 Years",
+    "tuition_intl_per_sem": "RM 10,800",
+    "entry_req": "Recognised Bachelor's degree + relevant work/project exposure + English proficiency proof",
+    "intake": "September / February",
+    "summary": "Blends strategic management, technology commercialisation, and venture building for international professionals.",
+    "highlights": ["Venture & Innovation Case Studies", "Global Cohort Networking", "Executive Mentorship"]
+  }
+]
